@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lift-primary: #ff4d29;
+  --color-lift-primary-dark: #d93c1c;
+  --color-lift-ink: #10141a;
+  --color-lift-paper: #f7f5f1;
+  --color-lift-line: #e4e0d8;
+  --color-lift-success: #1f9d55;
+  --color-lift-warning: #e6a700;
+  --color-lift-danger: #d92d20;
+  --font-display: "Clash Display", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-lift-paper);
+  color: var(--color-lift-ink);
+  font-family: var(--font-body);
+}
+
+::selection {
+  background-color: var(--color-lift-primary);
+  color: white;
+}
+
+.input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-lift-line);
+  background-color: white;
+  padding: 0.65rem 1rem;
+  font-size: 0.9rem;
+  outline: none;
+}
+.input:focus {
+  border-color: var(--color-lift-primary);
+}
